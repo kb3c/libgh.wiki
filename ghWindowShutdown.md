@@ -1,0 +1,1 @@
+`ghRET ghWindowShutdown( ghWINDOW* pwnd )`
