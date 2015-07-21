@@ -1,0 +1,1 @@
+`void ghWindowDestroy( ghWINDOW* pwnd )`
