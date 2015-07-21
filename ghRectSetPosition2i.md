@@ -1,0 +1,1 @@
+`ghRET ghRectSetPosition2i( ghRECT* pr, int x, int y )`
