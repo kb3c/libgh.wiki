@@ -1,0 +1,3 @@
+`... ghWindowGetTitle( ... )`
+
+*TODO*
