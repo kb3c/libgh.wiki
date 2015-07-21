@@ -1,0 +1,1 @@
+`ghRET ghRectSetRect( ghRECT* prdest, ghRECT* prsrc )`
