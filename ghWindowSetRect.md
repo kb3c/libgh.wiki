@@ -1,0 +1,1 @@
+`ghRET ghWindowSetRect( ghWINDOW* pwnd, const ghRECT* pr )`
