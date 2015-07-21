@@ -1,0 +1,1 @@
+`... ghWindowSetTitle( ghWINDOW* pwnd, const char* sztitle )`
