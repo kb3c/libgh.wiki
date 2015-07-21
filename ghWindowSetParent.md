@@ -1,0 +1,1 @@
+`... ghWindowSetParent( ghWINDOW* pwnd, ghWINDOW* pparent )`
