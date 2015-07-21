@@ -1,0 +1,1 @@
+`int ghRectGetWidth( ghRECT* pr )`
