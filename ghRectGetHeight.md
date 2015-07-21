@@ -1,0 +1,1 @@
+`int ghRectGetHeight( ghRECT* pr )`
