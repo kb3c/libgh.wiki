@@ -1,0 +1,3 @@
+`ghWINDOW* ghWindowCreate( ... )`
+
+*TODO*
