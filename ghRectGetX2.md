@@ -1,0 +1,1 @@
+`int ghRectGetX2( ghRECT* pr )`
