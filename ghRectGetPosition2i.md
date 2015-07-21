@@ -1,0 +1,1 @@
+`ghRET ghRectGetPosition2i( const ghRECT* pr, int* px, int* py )`
