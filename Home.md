@@ -18,6 +18,7 @@
 ## Function Reference
 
 * [ghCreate](ghCreate)
+* [ghDBGprintf](ghDBGprintf) : macro
 * [ghDestroy](ghDestroy)
 * [ghRectCreate](ghRectCreate)
 * [ghRectDestroy](ghRectDestroy)
