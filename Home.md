@@ -2,8 +2,18 @@
 
 ## Type Reference
 
-* ghBOOL
-* ghERROR
+* [ghAPPLICATION](ghAPPLICATION)
+* [ghBOOL](ghBOOL)
+* [ghERROR](ghERROR)
+* [ghFONT](ghFONT)
+* [ghGENERIC](ghGENERIC)
+* [ghHANDLER](ghHANDLER)
+* [ghIMAGE](ghIMAGE)
+* [ghMONITOR](ghMONITOR)
+* [ghRECT](ghRECT)
+* [ghRUNNABLE](ghRUNNABLE)
+* [ghWINDOW](ghWINDOW)
+
 
 ## Function Reference
 
@@ -34,9 +44,11 @@
 * [ghRunnableCreateDefault](ghRunnableCreateDefault)
 * [ghRunnableDestroy](ghRunnableDestroy)
 * [ghRunnableInit](ghRunnableInit)
-* [ghRunnableInitDefault](ghRunnableInitDefault)
+* [ghRunnableInitDefault](ghRunnableInitDefault) : tentative
 * [ghRunnableShutdown](ghRunnableShutdown)
 * [ghTerminalGetCSI](ghTerminalGetCSI)
+* [ghTGALoadFromFile](ghTGALoadFromFile) : tentative
+* [ghTGASaveToFile](ghTGASaveToFile) : tentative
 * [ghVersionGetArchitecture](ghVersionGetArchitecture)
 * [ghVersionGetAuthor](ghVersionGetAuthor)
 * [ghVersionGetBuild](ghVersionGetBuild)
@@ -50,6 +62,10 @@
 * [ghVersionGetTitle](ghVersionGetTitle)
 * [ghWindowCreate](ghWindowCreate)
 * [ghWindowDestroy](ghWindowDestroy)
+* [ghWindowGetShowState](ghWindowGetShowState)
+* [ghWindowGetZIndex](ghWindowGetZIndex)
 * [ghWindowInit](ghWindowInit)
 * [ghWindowSetParent](ghWindowSetParent)
+* [ghWindowSetShowState](ghWindowSetShowState)
+* [ghWindowSetZIndex](ghWindowSetZIndex)
 * [ghWindowShutdown](ghWindowShutdown)
