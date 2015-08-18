@@ -1,3 +1,3 @@
-`ghWINDOW* ghWindowCreate( ... )`
+`ghWINDOW* ghWindowCreate( void )`
 
-*TODO*
+Create (allocate only) a new ghWINDOW.
