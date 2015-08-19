@@ -1,6 +1,10 @@
-`int ghVersionGetProfileBuild( )`
+`int ghVersionGetProfileBuild( void )`
+
+**Description**
 
 Return the build count of current architecture/platform profile of libgh.
+
+**NOTE:** implementation/existence of this function is tentative.
 
 **See Also:**
 
