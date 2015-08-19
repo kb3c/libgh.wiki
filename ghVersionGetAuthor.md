@@ -1,4 +1,4 @@
-`char* ghVersionGetAuthor( )`
+`char* ghVersionGetAuthor( void )`
 
 **Description**
 
