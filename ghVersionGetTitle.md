@@ -1,4 +1,6 @@
-`char* ghVersionGetTitle( )`
+`char* ghVersionGetTitle( void )`
+
+**Description**
 
 Return a new string containing the official title of libgh.
 
