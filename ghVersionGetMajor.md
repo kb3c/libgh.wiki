@@ -1,4 +1,6 @@
-`int ghVersionGetMajor( )`
+`int ghVersionGetMajor( void )`
+
+**Description**
 
 Return the version `major` of libgh.
 
