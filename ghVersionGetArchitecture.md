@@ -4,6 +4,12 @@
 
 Return a string containing the architecture of this build of libgh.
 
+Possible Architectures Include:
+
+* x86_32
+* x86_64
+* armv7a
+
 **NOTE:** This function creates a new string which should be properly destroyed after use.
 
 **See Also:**
