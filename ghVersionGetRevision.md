@@ -1,4 +1,6 @@
-`int ghVersionGetRevision( )`
+`int ghVersionGetRevision( void )`
+
+**Description**
 
 Return the version `revision` of libgh.
 
