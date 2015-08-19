@@ -1,4 +1,6 @@
-`char* ghVersionGetArchitecture( )`
+`char* ghVersionGetArchitecture( void )`
+
+**Description**
 
 Return a string containing the architecture of this build of libgh.
 
