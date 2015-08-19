@@ -1,15 +1,12 @@
-`ghRECT* ghRectCreate( int x, int y, unsigned int width, unsigned int height )`
-
-**Arguments**
-
-* int x
-* int y
-* unsigned int width
-* unsigned int height
+`ghRECT* ghRectCreate( void )`
 
 **Description**
 
-Create (allocate and initialize) type `ghRECT` with argument-specified values.
+Create (allocate and initialize) 0x0 `ghRECT` at (0,0).
+
+**Deprecates**
+
+ghRECT* ghRectCreateSimple( void )
 
 **See Also:**
 
