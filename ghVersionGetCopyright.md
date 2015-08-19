@@ -1,4 +1,6 @@
-`char* ghVersionGetCopyright( )`
+`char* ghVersionGetCopyright( void )`
+
+**Description**
 
 Return a new string containing the official copyright of libgh.
 
