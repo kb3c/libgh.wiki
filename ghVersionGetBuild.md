@@ -1,4 +1,6 @@
-`int ghVersionGetBuild( )`
+`int ghVersionGetBuild( void )`
+
+**Description**
 
 Return the total build count of libgh.
 
