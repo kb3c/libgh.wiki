@@ -1,4 +1,6 @@
-`ghRECT* ghRectCreate( )`
+`ghRECT* ghRectCreate( void )`
+
+**Description**
 
 Create (allocate) type `ghRECT` with argument-specified values.
 
