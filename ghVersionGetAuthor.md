@@ -1,5 +1,7 @@
 `char* ghVersionGetAuthor( )`
 
+**Description**
+
 Return a new string with the (list of) author(s) for this version of libgh.
 
 **NOTE:** This function creates a new string which should be properly destroyed after use.
