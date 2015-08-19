@@ -1,4 +1,6 @@
-`int ghVersionGetMinor( )`
+`int ghVersionGetMinor( void )`
+
+**Description**
 
 Return the version `minor` of libgh.
 
