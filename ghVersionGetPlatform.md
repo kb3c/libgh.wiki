@@ -1,6 +1,15 @@
-`char* ghVersionGetPlatform( )`
+`char* ghVersionGetPlatform( void )`
+
+**Description**
 
 Return a string containing the platform of this build of libgh.
+
+Possible platforms include:
+
+* MSWIN
+* X11
+* macOS
+* CURSES
 
 **See Also:**
 
