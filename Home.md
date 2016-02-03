@@ -1,5 +1,7 @@
 # **libgh**
 
+Multiplatform Windowing API.
+
 ## Type Reference
 
 * [ghAPPLICATION](ghAPPLICATION)
