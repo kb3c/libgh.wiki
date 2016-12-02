@@ -1,10 +1,24 @@
-# **libgh**
+# **libGH**
 
-Multiplatform Windowing API.
+_providing lowlevel procedural abstractions for consistent implementation of multiplatform windowed user interfaces._
 
-## Type Reference
+Introducing the newest libGH, completely reworked laterally and forward implemented int the heaviest hitting development systems using the most up-to-date and hardest hitting tools available.
 
-* [ghAPPLICATION](ghAPPLICATION)
+Why?
+
+For the `cred`.
+
+
+So there are two flavours of development available with libGH...
+
+* C-style, using the lowlevel procedural interfaces.
+
+* C++ style, using a whole new slew of hierarchical objects architected especially for RAD.
+
+## C Style Strats
+
+### C Type Reference
+
 * [ghBOOL](ghBOOL)
 * [ghERROR](ghERROR)
 * [ghFONT](ghFONT)
@@ -13,11 +27,10 @@ Multiplatform Windowing API.
 * [ghIMAGE](ghIMAGE)
 * [ghMONITOR](ghMONITOR)
 * [ghRECT](ghRECT)
-* [ghRUNNABLE](ghRUNNABLE)
 * [ghWINDOW](ghWINDOW)
 
 
-## Function Reference
+### C Function Reference
 
 * [ghCreate](ghCreate)
 * [ghDBGprintf](ghDBGprintf) : macro
@@ -72,3 +85,10 @@ Multiplatform Windowing API.
 * [ghWindowSetShowState](ghWindowSetShowState)
 * [ghWindowSetZIndex](ghWindowSetZIndex)
 * [ghWindowShutdown](ghWindowShutdown)
+
+
+## C++ Style Strats
+
+### C++ Scalar Type Reference
+
+### C++ Object Type Reference
