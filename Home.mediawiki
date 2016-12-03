@@ -15,7 +15,24 @@ So there are two flavours of development available with libGH...
 
 * C++ style, using a whole new slew of hierarchical objects architected especially for RAD.
 
+
 ## C Style Strats
+
+### Getting Started
+
+Getting started with C Style libGH strats assumes you know your way around your own dev system a bit insofar as you know how to create a new project setup.
+
+In your entry point function, main, try the following:
+
+
+ghWINDOW* pWMain;
+ghInit();
+
+pWMain = ghWindowShow( ghWindowInit( ghWindowCreate() ) );
+
+return ghRun();
+
+
 
 ### C Type Reference
 
