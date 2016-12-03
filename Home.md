@@ -32,6 +32,9 @@ So there are two flavours of development available with libGH...
 
 ### C Function Reference
 
+
+* [ghInit](ghInit)
+
 * [ghCreate](ghCreate)
 * [ghDBGprintf](ghDBGprintf) :: aka ghDpf
 * [ghDBGVRBprintf](ghDBGVRBprintf) :: aka ghDVpf
