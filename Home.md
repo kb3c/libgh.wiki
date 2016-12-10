@@ -1,4 +1,4 @@
-# **libGH**
+# libGH
 
 _providing lowlevel procedural abstractions for consistent implementation of multiplatform windowed user interfaces._
 
