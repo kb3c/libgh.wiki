@@ -24,14 +24,14 @@ Getting started with C Style libGH strats assumes you know your way around your 
 
 In your entry point function, main, try the following:
 
-
+```c
 ghWINDOW* pWMain;
 ghInit();
 
 pWMain = ghWindowShow( ghWindowInit( ghWindowCreate() ) );
 
 return ghRun();
-
+```
 
 
 ### C Type Reference
