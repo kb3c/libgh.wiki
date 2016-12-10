@@ -2,7 +2,7 @@
 
 Destroy (free) previously allocated `ghRECT`.
 
-Note: this is a specialized convenience function for the generic `ghDestroy`. Calling `ghDestroy` on a `ghRECT` will indirectly call this function.
+**NOTE:** this is a specialized convenience function for the generic `ghDestroy`. Calling `ghDestroy` on a `ghRECT` will indirectly call this function.
 
 **See Also:**
 
