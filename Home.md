@@ -193,6 +193,8 @@ We'll continue this shortly.
 * [ghWindowSetZIndex](ghWindowSetZIndex)
 * [ghWindowShutdown](ghWindowShutdown)
 
+* [ghWindowSetTextBackground](ghWindowSetTextBackground)
+* [ghWindowSetTextColor](ghWindowSetTextColor)
 
 ## C++ Style Strats
 
